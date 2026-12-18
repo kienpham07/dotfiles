@@ -1,4 +1,4 @@
 theme = noctalia
-background-opacity = 0.85
-custom-shader = shaders/cursor_smear.glsl
+background-opacity = 0.9
+# custom-shader = shaders/cursor_smear.glsl
 scrollbar = system

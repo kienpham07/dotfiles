@@ -1,0 +1,15 @@
+{
+  "wallpaperDirectory": "/home/kienpham07/Downloads/Wallpaper-Image/4K Wallpaper Dump REUPLOAD/",
+  "carouselMode": "wrap",
+  "overlayOpacity": 80,
+  "cornerRadius": 0,
+  "itemWidth": 300,
+  "itemHeight": 420,
+  "borderWidth": 3,
+  "expandSelected": "false",
+  "selectedScale": 108,
+  "expandMultiplier": 120,
+  "enableHoldExpand": "false",
+  "holdExpandRatio": 35,
+  "holdDelay": 1500
+}

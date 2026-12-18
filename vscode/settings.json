@@ -2,7 +2,7 @@
   "workbench.iconTheme": "flow-dim",
   "terminal.integrated.fontSize": 13,
   "editor.minimap.enabled": false,
-  "workbench.activityBar.location": "bottom",
+  "workbench.activityBar.location": "top",
   "vscode_custom_css.imports": [
     "file:///home/kienpham07/.config/Code/User/custom-vscode.css",
   ],
@@ -146,5 +146,8 @@
   ],
   "workbench.colorTheme": "Dark Modern",
   "workbench.secondarySideBar.defaultVisibility": "visible",
-  "workbench.tree.renderIndentGuides": "none"
+  "workbench.tree.renderIndentGuides": "none",
+  "go.toolsManagement.autoUpdate": true,
+  "chat.viewSessions.orientation": "stacked",
+  "aws.cloudformation.telemetry.enabled": false
 }

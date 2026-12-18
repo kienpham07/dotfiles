@@ -161,3 +161,9 @@ export PATH=$PATH:/home/kienpham07/.spicetify
 # Set editor
 export EDITOR=nvim
 export VISUAL=nvim
+
+# Pyroclear effect (https://github.com/shreyanth-sureshkrishnaa/pyroclear)
+export PATH="$HOME/.cargo/bin:$PATH"
+alias clear="pyroclear"
+export PATH="$HOME/go/bin:$PATH"
+export PATH="$PATH:$HOME/.spicetify"

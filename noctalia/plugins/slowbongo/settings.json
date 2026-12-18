@@ -1,0 +1,26 @@
+{
+  "idleTimeout": 150,
+  "waitingTimeout": 30000,
+  "catColor": "default",
+  "catSize": 1,
+  "catOffsetY": 0,
+  "raveMode": false,
+  "tappyMode": false,
+  "useMprisFilter": false,
+  "inputDevices": [
+    "/dev/input/event22",
+    "/dev/input/event23",
+    "/dev/input/event17",
+    "/dev/input/event18",
+    "/dev/input/event21",
+    "/dev/input/event20",
+    "/dev/input/event24",
+    "/dev/input/event26",
+    "/dev/input/event3",
+    "/dev/input/event31",
+    "/dev/input/event30",
+    "/dev/input/event27",
+    "/dev/input/event29",
+    "/dev/input/event28"
+  ]
+}

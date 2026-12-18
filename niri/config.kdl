@@ -275,8 +275,14 @@ layout {
 spawn-at-startup "qs" "-c" "noctalia-shell"
 spawn-sh-at-startup "pkill -9 wl-paste; /usr/bin/wl-paste --watch /usr/bin/cliphist store"
 
+// Niri mpvpaper live wallpaper
+spawn-at-startup "python3" "/home/kienpham07/.local/bin/niri-mpvpaper-auto.py"
+
 // Setup splash screen animations
 spawn-sh-at-startup "timeout 5 ksplashqml --nofork --test /home/kienpham07/.local/share/plasma/look-and-feel/a2n.kuro"
+
+// File portal picker
+spawn-at-startup "dbus-update-activation-environment" "--systemd" "QT_QPA_PLATFORMTHEME" "KDE_SESSION_VERSION"
 
 window-rule {
     match app-id="^ksplashqml$"
